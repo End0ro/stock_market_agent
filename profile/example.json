@@ -1,0 +1,11 @@
+{
+  "language": "ru",
+  "holdings": ["KO"],
+  "excluded_types": ["alcohol", "pork", "gambling", "tobacco", "adult_entertainment", "weapons_defense", "banks_insurance"],
+  "rules": {"max_payout_ratio": 0.8, "max_yield_pct": 6.0},
+  "pool": [
+    {"ticker": "PEP", "name": "PepsiCo", "cik": "0000077476", "news_names": ["PepsiCo", "Pepsi"]},
+    {"ticker": "PG", "name": "Procter & Gamble", "cik": "0000080424", "news_names": ["Procter & Gamble", "P&G"]},
+    {"ticker": "JNJ", "name": "Johnson & Johnson", "cik": "0000200406", "news_names": ["Johnson & Johnson"]}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "ticker": "NVDA",
+  "as_of": "2026-11-12",
+  "verdict": "review",
+  "reason": "Synthetic urgent news for the evening replay.",
+  "roles": {
+    "news_analyst": {
+      "status": "ok",
+      "events": [
+        {
+          "date": "2026-11-12",
+          "headline": "Example company announcement",
+          "url": "https://example.com/news/company-announcement",
+          "type": "scandal",
+          "severity": "high",
+          "why": "Synthetic event for the news deduplication test."
+        }
+      ]
+    },
+    "price_analyst": {
+      "status": "ok",
+      "close": 100,
+      "close_date": "2026-11-12",
+      "day_change_pct": -4.34,
+      "drop_from_20d_high_pct": 25.13,
+      "url": "https://example.com/prices"
+    }
+  }
+}

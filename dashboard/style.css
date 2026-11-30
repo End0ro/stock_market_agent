@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+  font: 100%/1.55 "Geist", system-ui, sans-serif;
+  color: #f2f4fc;
+  background: #0b0f1a;
+  --muted: #adb8cf;
+  --line: #303951;
+  --surface: #141c2d;
+  --mint: #55f4cf;
+  --rose: #ff9db3;
+  --amber: #ffd181;
+}
+* { box-sizing: border-box; }
+[hidden], p:empty, footer:empty { display: none; }
+body { margin: 0; background: radial-gradient(ellipse at 50% 0, #192540, transparent 40rem); min-height: 100vh; }
+p, h1, h2, h3, figure { margin: 0; }
+.wrap { width: min(100% - 2rem, 65rem); margin-inline: auto; }
+.masthead { border-bottom: 1px solid var(--line); }
+.banner { display: flex; justify-content: space-between; align-items: baseline; gap: .25rem 1rem; flex-wrap: wrap; padding-block: .95rem; }
+.brand { font-size: .9rem; font-weight: 700; }
+#updated, .meta { color: var(--muted); font-size: .875rem; }
+.report-heading { padding-block: clamp(1.3rem, 4vw, 2.7rem) 1.15rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: -.055em; line-height: 1.07; }
+h2 { font-size: 1.25rem; letter-spacing: -.02em; margin-bottom: .75rem; }
+h3 { font-size: 1rem; }
+.meta { margin-bottom: .35rem; }
+#status { margin-top: .65rem; }
+section + section { margin-top: 1.5rem; }
+#alerts {
+  border: 1px solid #715334;
+  border-left: .25rem solid var(--amber);
+  border-radius: .95rem;
+  background: linear-gradient(120deg, #2a231f, #191f30);
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+#alerts h2, .alert-ticker { color: var(--amber); }
+.alert-ticker { font-size: .875rem; font-weight: 750; letter-spacing: .075em; }
+.alert-headline { margin-top: .18rem; font-size: 1.18rem; font-weight: 700; }
+.alert-card h3 { margin-top: .8rem; }
+.alert-card h3 + p { color: #d7deed; }
+.alert-card + .alert-card, .more-alerts { border-top: 1px solid #715334; margin-top: .9rem; padding-top: .75rem; }
+.more-alerts .alert-card { padding-top: .75rem; }
+#stock-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem; align-items: start; }
+.stock { min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: .95rem; }
+summary { cursor: pointer; font-weight: 650; }
+.stock-summary { display: block; list-style: none; padding: clamp(.85rem, 2.5vw, 1.25rem); border-radius: .9rem; }
+.stock-summary::-webkit-details-marker { display: none; }
+.stock-summary:hover { background: #1b263d; }
+.stock-head, .price { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .2rem .75rem; }
+.ticker { font-size: 1.12rem; font-weight: 800; letter-spacing: .045em; }
+.verdict { color: #c2d3ff; background: #243350; border-radius: 2rem; padding: .12rem .55rem; font-size: .875rem; }
+.verdict.review { color: var(--amber); background: #412e28; }
+.price { margin-top: .4rem; font-variant-numeric: tabular-nums; }
+.value { font-size: clamp(1.35rem, 4vw, 1.9rem); letter-spacing: -.04em; }
+.change { color: var(--mint); font-size: .95rem; }
+.change.down { color: var(--rose); }
+.price-meta, .period, figcaption { color: var(--muted); font-size: .875rem; font-weight: 400; }
+.sparkline { margin-block: .55rem .35rem; }
+canvas { width: 100%; height: 3.25rem; display: block; }
+.expand-label { display: block; margin-top: .55rem; color: #d2e0ff; font-size: .875rem; }
+.expand-label::before { content: "+ "; }
+.stock[open] .expand-label::before { content: "− "; }
+.stock-detail { border-top: 1px solid var(--line); padding: .85rem 1rem 1rem; overflow-wrap: anywhere; }
+.stock-detail h3, .news { margin-top: .7rem; }
+.analyst-view { border-top: 1px solid var(--line); margin-top: .65rem; padding-top: .65rem; }
+.analyst-view ul { margin: .5rem 0 .25rem; padding-left: 1.15rem; }
+.analyst-view li + li { margin-top: .45rem; }
+.financials, .gaps { padding-left: 1.15rem; margin-block: .5rem .1rem; }
+.financials li + li, .gaps li + li { margin-top: .45rem; }
+.gaps { color: var(--muted); }
+a { color: #a7c8ff; text-underline-offset: .18em; overflow-wrap: anywhere; }
+a.source { font-size: .875rem; font-weight: 500; margin-left: .45rem; }
+#overview { padding: 1rem 1.15rem; border: 1px solid var(--line); border-radius: .95rem; background: var(--surface); }
+#overview p + p { margin-top: .35rem; }
+:focus-visible { outline: 2px solid var(--mint); outline-offset: .15rem; }
+footer { color: var(--muted); padding-block: 1.5rem 2rem; font-size: .9rem; }
+@media (max-width: 35rem) {
+  #stock-list { grid-template-columns: 1fr; gap: .65rem; }
+  .wrap { width: calc(100% - 1.5rem); }
+}

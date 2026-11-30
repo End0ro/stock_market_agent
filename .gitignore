@@ -1,0 +1,16 @@
+.superpowers/
+.env
+node_modules/
+__pycache__/
+.venv/
+reports/*.roles.json
+reports/news-*.json
+reports/evening-checks-*.json
+reports/explain-evening-*.json
+records/
+reports/qa-*.md
+profile/client.json
+profile/investor-context.md
+/voice.md
+dashboard/snapshot.json
+dashboard/evening.json

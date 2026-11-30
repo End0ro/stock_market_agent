@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "allow": ["Bash(python -m tools *)", "Bash(date -u +%F)", "Edit(reports/**)"],
+    "deny": ["WebSearch", "WebFetch", "Bash(curl *)", "Bash(wget *)", "mcp__plugin_telegram_telegram__*", "mcp__tradernet__place_order", "mcp__tradernet__cancel_order", "mcp__tradernet__set_stop_loss_take_profit", "mcp__tradernet__raw_api_call", "mcp__tradernet__add_price_alert", "mcp__tradernet__delete_price_alert"]
+  }
+}

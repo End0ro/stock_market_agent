@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Рыночный отчёт</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="report.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap banner">
+      <span class="brand">Рыночный отчёт</span>
+      <p id="updated"></p>
+    </div>
+  </header>
+  <main class="wrap">
+    <header class="report-heading">
+      <p id="date" class="meta"></p>
+      <h1 id="title">Отчёт</h1>
+      <p id="status" role="status">Загружаем отчёт…</p>
+    </header>
+    <section id="alerts" aria-labelledby="alerts-title" hidden>
+      <h2 id="alerts-title"></h2>
+      <div id="alert-list"></div>
+    </section>
+    <section id="stocks" aria-labelledby="stocks-title" hidden>
+      <h2 id="stocks-title">Акции</h2>
+      <div id="stock-list"></div>
+    </section>
+    <section id="overview" aria-labelledby="overview-title" hidden>
+      <h2 id="overview-title"></h2>
+      <div id="overview-list"></div>
+    </section>
+    <footer id="disclaimer"></footer>
+  </main>
+</body>
+</html>
